@@ -1,0 +1,16 @@
+{
+  "edition_not_found": "Китоб формати топилмади",
+  "asset_not_found": "Файл топилмади",
+  "invalid_format": "Файл тури қўллаб-қувватланмайди",
+  "file_too_large": "Файл ҳажми рухсат этилган чегарадан катта",
+  "upload_not_confirmed": "Аввал файл юкланг (юклаш тасдиқланмаган)",
+  "upload_not_found": "Юкланган файл топилмади",
+  "encryption_disabled": "Контент шифрлаш созланмаган",
+  "preview_not_found": "Бепул намуна топилмади",
+  "preview_locked": "Бу намуна энди бепул эмас",
+  "processing_started": "Қайта ишлаш бошланди",
+  "book_not_found": "Китоб топилмади",
+  "highlight_not_found": "Иқтибос топилмади",
+  "highlight_category_unknown": "Иқтибос туркуми нотўғри",
+  "highlight_client_id_conflict": "Бу `clientId` бошқа китобнинг иқтибосига тегишли"
+}

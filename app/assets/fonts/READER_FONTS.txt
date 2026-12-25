@@ -1,0 +1,11 @@
+Reader fonts bundled for offline reading (no runtime network fetch).
+
+- Tinos  (Tinos-Regular.ttf)  — serif, "Times New Roman" muqobili.
+    Copyright (c) Google Inc. SIL Open Font License 1.1.
+    https://github.com/google/fonts/tree/main/ofl/tinos
+- Arimo  (Arimo-Regular.ttf)  — sans-serif, "Arial" muqobili.
+    Copyright The Arimo Project Authors. SIL Open Font License 1.1.
+    https://github.com/google/fonts/tree/main/ofl/arimo
+
+SIL OFL 1.1 to'liq matni: OFL-Reader-Fonts.txt (Inter uchun: OFL.txt).
+Faqat Regular (w400) bundle qilingan — reader oddiy matn ko'rsatadi.

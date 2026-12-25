@@ -1,0 +1,10 @@
+{
+  "book_not_found": "Book not found",
+  "content_not_found": "Content is not ready or not found",
+  "access_denied": "You do not have access to this book",
+  "device_not_found": "Device is not registered",
+  "device_key_required": "Device public key is required (re-register the device)",
+  "invalid_device_key": "Invalid device public key",
+  "format_not_covered": "Your subscription does not include this format. Upgrade to the full plan.",
+  "offline_requires_subscription": "A subscription is required to listen to audiobooks offline"
+}

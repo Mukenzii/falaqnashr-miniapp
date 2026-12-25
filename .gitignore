@@ -1,0 +1,33 @@
+# Real settings and secrets never go into the repository: copy the matching
+# .env.example to .env and fill it in on the machine that runs the code.
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.dart_tool/
+coverage/
+
+# Flutter / native tooling
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*firebase-adminsdk*
+
+# Local machine
+.DS_Store
+.claude/
+.upstream/
+*.log

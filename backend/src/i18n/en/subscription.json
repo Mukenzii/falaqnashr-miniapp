@@ -1,0 +1,17 @@
+{
+  "already_active": "The user already has an active subscription",
+  "downgrade_not_allowed": "You already have a broader subscription — this plan would add nothing to it",
+  "intro_incomplete": "The intro price and its window must be set together",
+  "intro_price_invalid": "The intro price must be lower than the regular price",
+  "intro_window_invalid": "The intro window must be between 1 and 720 hours",
+  "invalid_old_price": "The pre-discount price must be higher than the current price",
+  "no_plan_for_tier": "No active plan for this tier — contact an administrator",
+  "not_found": "Subscription not found",
+  "not_pending": "Subscription status is not payable",
+  "payment_failed": "Payment failed",
+  "plan_inactive": "Plan is not active",
+  "successor_cycle": "The successor plan chain forms a loop",
+  "successor_invalid": "A plan cannot be its own successor",
+  "tier_period_taken": "An active plan already exists for this tier and period",
+  "plan_not_found": "Plan not found"
+}

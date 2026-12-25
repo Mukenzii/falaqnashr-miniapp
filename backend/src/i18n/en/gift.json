@@ -1,0 +1,7 @@
+{
+  "not_found": "Gift not found",
+  "redeemed": "This gift has already been redeemed",
+  "expired": "The gift redemption period has expired",
+  "refunded": "This gift has been cancelled",
+  "wrong_recipient": "This gift is addressed to a different phone number"
+}

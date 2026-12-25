@@ -1,0 +1,58 @@
+{
+  "parameters": {
+    "min_supported_version": {
+      "defaultValue": {
+        "value": "1.0.0+12"
+      },
+      "description": "Shundan past versiyada bloklovchi dialog chiqadi. Faqat kritik holatda ko'tariladi (masalan relizda jiddiy bug). 0.0.0 = hech kim bloklanmaydi.",
+      "valueType": "STRING"
+    },
+    "latest_version": {
+      "defaultValue": {
+        "value": "1.0.0+15"
+      },
+      "description": "Shundan past versiyada yumshoq eslatma (sheet) chiqadi. Reliz Play/App Store'da 100% rollout bo'lgach ko'tariladi.",
+      "valueType": "STRING"
+    },
+    "update_store_url_android": {
+      "defaultValue": {
+        "value": "https://play.google.com/store/apps/details?id=com.devline.falaq_nashr"
+      },
+      "description": "Play Market havolasi. Play in-app update ishlamagan holatda fallback sifatida ochiladi.",
+      "valueType": "STRING"
+    },
+    "update_store_url_ios": {
+      "defaultValue": {
+        "value": "https://apps.apple.com/app/id6789527504"
+      },
+      "description": "App Store havolasi: https://apps.apple.com/app/id<APP_STORE_ID>. Bo'sh bo'lsa iOS'da yangilash eslatmasi umuman ko'rsatilmaydi (foydalanuvchi ishlamaydigan tugma bilan qamalib qolmasligi uchun).",
+      "valueType": "STRING"
+    },
+    "update_notes": {
+      "defaultValue": {
+        "value": "{\"uz\":\"Ilova faoliyati yaxshilandi, reader rejimi va barqarorlik oshirildi.\",\"ru\":\"Улучшена работа приложения, режим чтения и общая стабильность.\",\"en\":\"App performance improved, reader mode optimized, and stability enhanced.\"}"
+      },
+      "description": "Reliz izohi tillar bo'yicha: {\"uz\":\"...\",\"ru\":\"...\",\"en\":\"...\"}. Bo'sh bo'lsa standart matn ishlatiladi.",
+      "valueType": "JSON"
+    },
+    "update_soft_interval_hours": {
+      "defaultValue": {
+        "value": "48"
+      },
+      "description": "Yumshoq eslatma qayta chiqishidan oldingi soatlar. Yangi latest_version chiqsa interval kutilmaydi.",
+      "valueType": "NUMBER"
+    },
+    "ios_payment_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "iOS platformasida to'lovlar va obunalarni ko'rsatish (App Store review paytida false, tasdiqlangach true qilinadi).",
+      "valueType": "BOOLEAN"
+    }
+  },
+  "parameterGroups": {},
+  "conditions": [],
+  "version": {
+    "description": "App update gate parametrlari"
+  }
+}

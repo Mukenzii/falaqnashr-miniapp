@@ -1,0 +1,5 @@
+{
+  "code_in_use": "Users have already come from this campaign — the code cannot be changed",
+  "code_taken": "This code is already taken",
+  "invalid_code": "The code may contain only lowercase letters, digits and hyphens (2–32 characters)"
+}

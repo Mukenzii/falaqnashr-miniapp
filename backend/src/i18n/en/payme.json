@@ -1,0 +1,17 @@
+{
+  "not_configured": "Payme payment is not configured",
+  "order_not_found": "Order not found",
+  "order_not_payable": "Order is not payable",
+  "unavailable": "Payme service did not respond, please try again later",
+  "card_saved": "Card saved",
+  "card_removed": "Card removed",
+  "card_not_found": "Card not found",
+  "card_not_verified": "The card is not verified with an SMS code",
+  "card_not_recurrent": "This card is closed for recurring payments",
+  "card_token_invalid": "Invalid card token",
+  "card_limit_reached": "Saved card limit reached",
+  "card_required": "No saved card — add a card first",
+  "auto_renew_subscription_only": "Auto-renewal can only be enabled when paying for a subscription",
+  "payment_declined": "The payment failed. Try another card",
+  "amount_over_test_limit": "The payment amount exceeds the test-mode limit"
+}

@@ -1,0 +1,10 @@
+{
+  "book_not_found": "Book not found or not published",
+  "not_found": "Review not found",
+  "not_finished": "Finish reading/listening to the book before leaving a review",
+  "reply_saved": "Reply saved",
+  "reply_not_found": "This review has no admin reply",
+  "moderation_saved": "Moderation decision saved",
+  "moderation_status_invalid": "Status must be either APPROVED or REJECTED",
+  "moderation_reason_required": "Provide a reason for hiding (5–500 characters)"
+}

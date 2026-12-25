@@ -1,0 +1,6 @@
+{
+  "not_found": "Admin not found",
+  "email_taken": "This email is already taken",
+  "user_not_found": "User not found",
+  "stats_range_invalid": "Invalid report period: start is after end or longer than 400 days."
+}

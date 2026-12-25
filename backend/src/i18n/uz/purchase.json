@@ -1,0 +1,11 @@
+{
+  "book_not_found": "Kitob topilmadi yoki chop etilmagan",
+  "not_purchasable": "Bu kitob alohida sotib olinmaydi",
+  "price_missing": "Kitob narxi belgilanmagan",
+  "already_owned": "Bu kitob allaqachon sotib olingan",
+  "not_found": "Xarid topilmadi",
+  "not_pending": "Xarid holati to'lovga mos emas",
+  "payment_failed": "To'lov amalga oshmadi",
+  "format_not_sold": "Bu format alohida sotilmaydi",
+  "buy_missing_format": "Bu kitobning bir formati sizda bor — yetishmayotgan formatni alohida sotib oling"
+}

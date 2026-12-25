@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bildirishnoma ikonkasi tusi (Android 5+ kichik ikonkani shu rangga
+         bo'yaydi). Ilovaning asosiy rangi: AppColors.primary. -->
+    <color name="notification_color">#4D7DDD</color>
+	<color name="ic_launcher_background">#1A54A7</color>
+</resources>

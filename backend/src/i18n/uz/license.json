@@ -1,0 +1,10 @@
+{
+  "book_not_found": "Kitob topilmadi",
+  "content_not_found": "Kontent tayyor emas yoki topilmadi",
+  "access_denied": "Bu kitobga kirish huquqingiz yo'q",
+  "device_not_found": "Qurilma ro'yxatdan o'tmagan",
+  "device_key_required": "Qurilma ochiq kaliti kerak (qurilmani qayta ro'yxatdan o'tkazing)",
+  "invalid_device_key": "Qurilma ochiq kaliti yaroqsiz",
+  "format_not_covered": "Obunangiz bu formatni qamramaydi. To'liq obunaga o'ting.",
+  "offline_requires_subscription": "Audiokitobni oflayn tinglash uchun obuna kerak"
+}

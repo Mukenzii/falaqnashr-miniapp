@@ -1,0 +1,9 @@
+{
+  "not_configured": "Fayl saqlash xizmati sozlanmagan",
+  "file_required": "Fayl yuborilmadi",
+  "invalid_image_type": "Faqat JPEG, PNG yoki WebP rasm qabul qilinadi",
+  "file_too_large": "Fayl hajmi juda katta (maksimal 5 MB)",
+  "upload_too_large": "Fayl hajmi juda katta (maksimal 2 MB)",
+  "invalid_upload": "Rasmni o'qib bo'lmadi: fayl buzilgan yoki ko'rsatilgan formatga mos emas",
+  "empty_svg": "SVG tozalangandan keyin chiziladigan element qolmadi. Ichiga rastr rasm yoki skript joylangan bo'lishi mumkin — sof vektor eksportini yuklang"
+}

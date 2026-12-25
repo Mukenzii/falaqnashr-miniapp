@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devline.falaq_nashr",
+      "sha256_cert_fingerprints": [
+        "7D:87:3A:05:37:74:74:37:74:43:78:22:65:03:97:B6:F9:4A:D0:2D:83:2C:1D:8C:7D:3F:3B:D2:D5:39:57:F3",
+        "52:EA:55:BE:BE:32:1F:29:BD:A1:40:E9:1C:CF:BE:A1:F3:C8:09:FF:49:F9:54:E2:61:2A:BC:EB:8F:00:B9:39",
+        "46:50:CF:B4:5D:65:7E:70:8C:BD:9D:A3:3C:E9:48:70:06:8B:02:A0:29:05:F3:DC:F2:A7:96:C4:7E:45:D0:D6",
+        "C7:0F:DE:2B:56:A9:2E:CB:D4:32:60:8C:04:46:B2:CA:21:84:F0:8C:A9:65:44:C7:BC:BD:75:97:10:92:FA:4F"
+      ]
+    }
+  }
+]

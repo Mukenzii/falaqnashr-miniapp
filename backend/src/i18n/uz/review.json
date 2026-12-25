@@ -1,0 +1,10 @@
+{
+  "book_not_found": "Kitob topilmadi yoki chop etilmagan",
+  "not_found": "Sharh topilmadi",
+  "not_finished": "Sharh qoldirish uchun avval kitobni o'qib/eshitib tugating",
+  "reply_saved": "Javob saqlandi",
+  "reply_not_found": "Bu sharhda admin javobi yo'q",
+  "moderation_saved": "Moderatsiya qarori saqlandi",
+  "moderation_status_invalid": "Holat faqat APPROVED yoki REJECTED bo'lishi mumkin",
+  "moderation_reason_required": "Yashirish sababini yozing (5–500 belgi)"
+}

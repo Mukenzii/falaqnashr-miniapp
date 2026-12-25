@@ -1,0 +1,24 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["96TT9SY4TH.com.devline.falaqNashr"],
+        "components": [
+          {
+            "/": "/book/*",
+            "comment": "Kitob sahifasi ilovada ochiladi"
+          },
+          {
+            "/": "/i/*",
+            "comment": "Do'st taklifi havolasi ilovada ochiladi"
+          },
+          {
+            "/": "*",
+            "exclude": true,
+            "comment": "Qolgan hamma sahifa brauzerda qoladi"
+          }
+        ]
+      }
+    ]
+  }
+}

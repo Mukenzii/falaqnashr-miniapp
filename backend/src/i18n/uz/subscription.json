@@ -1,0 +1,17 @@
+{
+  "already_active": "Foydalanuvchida allaqachon faol obuna bor",
+  "downgrade_not_allowed": "Sizda keng qamrovli obuna allaqachon faol — bu tarif unga hech narsa qo'shmaydi",
+  "intro_incomplete": "Kirish narxi va uning muddati birga ko'rsatilishi kerak",
+  "intro_price_invalid": "Kirish narxi asosiy narxdan kichik bo'lishi kerak",
+  "intro_window_invalid": "Kirish narxi muddati 1 soatdan 720 soatgacha bo'lishi kerak",
+  "invalid_old_price": "Chegirmagacha bo'lgan narx joriy narxdan katta bo'lishi kerak",
+  "no_plan_for_tier": "Bu daraja uchun faol tarif yo'q — administrator bilan bog'laning",
+  "not_found": "Obuna topilmadi",
+  "not_pending": "Obuna holati to'lovga mos emas",
+  "payment_failed": "To'lov amalga oshmadi",
+  "plan_inactive": "Tarif faol emas",
+  "successor_cycle": "Voris tariflar zanjiri aylanib qoldi",
+  "successor_invalid": "Tarif o'zining vorisi bo'la olmaydi",
+  "tier_period_taken": "Bu daraja va muddat uchun allaqachon faol tarif bor",
+  "plan_not_found": "Tarif topilmadi"
+}

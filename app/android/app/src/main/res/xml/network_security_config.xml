@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- just_audio StreamAudioSource lokal proksi server (127.0.0.1) orqali
+         deshifrlangan baytlarni ExoPlayer'ga uzatadi. Android cleartext HTTP'ni
+         bloklaydi — shuning uchun FAQAT localhost uchun ruxsat beramiz. Qolgan
+         barcha domenlar uchun standart xavfsiz (cleartext yopiq) holat saqlanadi. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config>
+</network-security-config>

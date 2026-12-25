@@ -1,0 +1,16 @@
+{
+  "edition_not_found": "Book format not found",
+  "asset_not_found": "Asset not found",
+  "invalid_format": "Unsupported file type",
+  "file_too_large": "File size exceeds the allowed limit",
+  "upload_not_confirmed": "Upload the file first (upload not confirmed)",
+  "upload_not_found": "Uploaded file not found",
+  "encryption_disabled": "Content encryption is not configured",
+  "preview_not_found": "Preview not found",
+  "preview_locked": "This preview is no longer free",
+  "processing_started": "Processing started",
+  "book_not_found": "Book not found",
+  "highlight_not_found": "Highlight not found",
+  "highlight_category_unknown": "Unknown highlight category",
+  "highlight_client_id_conflict": "This `clientId` belongs to a highlight in another book"
+}

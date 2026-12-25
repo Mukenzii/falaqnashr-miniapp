@@ -1,0 +1,6 @@
+{
+  "not_found": "Admin topilmadi",
+  "email_taken": "Bu email allaqachon band",
+  "user_not_found": "Foydalanuvchi topilmadi",
+  "stats_range_invalid": "Hisobot davri noto'g'ri: boshlanish tugashdan keyin yoki 400 kundan uzun."
+}

@@ -1,0 +1,9 @@
+{
+  "not_found": "Bildirishnoma topilmadi",
+  "send_queued": "Bildirishnoma navbatga qo'yildi",
+  "scheduled_in_past": "Yuborish vaqti kelajakda bo'lishi kerak",
+  "segment_incomplete": "Segment uchun qo'shimcha maydon to'ldirilmagan",
+  "deep_link_not_allowed": "Havola faqat falaq: yoki https: sxemasida bo'lishi mumkin",
+  "level_not_found": "Bunday daraja sozlamada yo'q",
+  "subtype_requires_new_book": "Kichik tur faqat `NEW_BOOK` turidagi bildirishnomada ishlatiladi"
+}

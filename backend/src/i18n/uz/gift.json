@@ -1,0 +1,7 @@
+{
+  "not_found": "Sovg'a topilmadi",
+  "redeemed": "Bu sovg'a allaqachon qabul qilingan",
+  "expired": "Sovg'ani qabul qilish muddati tugagan",
+  "refunded": "Bu sovg'a bekor qilingan",
+  "wrong_recipient": "Bu sovg'a boshqa telefon raqamiga atalgan"
+}

@@ -1,0 +1,10 @@
+{
+  "book_not_found": "Китоб топилмади ёки чоп этилмаган",
+  "not_found": "Шарҳ топилмади",
+  "not_finished": "Шарҳ қолдириш учун аввал китобни ўқиб/эшитиб тугатинг",
+  "reply_saved": "Жавоб сақланди",
+  "reply_not_found": "Бу шарҳда админ жавоби йўқ",
+  "moderation_saved": "Модерация қарори сақланди",
+  "moderation_status_invalid": "Ҳолат фақат APPROVED ёки REJECTED бўлиши мумкин",
+  "moderation_reason_required": "Яшириш сабабини ёзинг (5–500 белги)"
+}

@@ -1,0 +1,17 @@
+{
+  "not_configured": "Payme to'lovi sozlanmagan",
+  "order_not_found": "Buyurtma topilmadi",
+  "order_not_payable": "Buyurtma to'lov uchun mavjud emas",
+  "unavailable": "Payme xizmati javob bermadi, keyinroq urinib ko'ring",
+  "card_saved": "Karta saqlandi",
+  "card_removed": "Karta o'chirildi",
+  "card_not_found": "Karta topilmadi",
+  "card_not_verified": "Karta SMS kod bilan tasdiqlanmagan",
+  "card_not_recurrent": "Bu karta takroriy to'lovlar uchun yopiq",
+  "card_token_invalid": "Karta tokeni yaroqsiz",
+  "card_limit_reached": "Saqlangan kartalar soni chegarasiga yetdi",
+  "card_required": "Saqlangan karta yo'q — avval karta qo'shing",
+  "auto_renew_subscription_only": "Avtomatik yangilash faqat obuna to'lovida yoqiladi",
+  "payment_declined": "To'lov amalga oshmadi. Boshqa karta bilan urinib ko'ring",
+  "amount_over_test_limit": "Sinov muhitida to'lov summasi chegarasidan oshdi"
+}

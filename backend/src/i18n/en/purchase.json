@@ -1,0 +1,11 @@
+{
+  "book_not_found": "Book not found or not published",
+  "not_purchasable": "This book is not sold individually",
+  "price_missing": "Book price is not set",
+  "already_owned": "This book is already purchased",
+  "not_found": "Purchase not found",
+  "not_pending": "Purchase status is not payable",
+  "payment_failed": "Payment failed",
+  "format_not_sold": "This format is not sold separately",
+  "buy_missing_format": "You already own one format of this book — buy the missing format separately"
+}

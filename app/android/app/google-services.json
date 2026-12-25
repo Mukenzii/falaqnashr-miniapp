@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "514555497888",
+    "project_id": "falaq-nashr-58b68",
+    "storage_bucket": "falaq-nashr-58b68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514555497888:android:44e53af7e804982c0368c5",
+        "android_client_info": {
+          "package_name": "com.devline.falaq_nashr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "514555497888-1egrkiompdjk3p7mvvkvcf1avoc6hhcm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devline.falaq_nashr",
+            "certificate_hash": "fd8337951f4dd31171c98bd2cf214b0de7932ad3"
+          }
+        },
+        {
+          "client_id": "514555497888-k718lva321l3gpufo7fuecif28kbegsu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devline.falaq_nashr",
+            "certificate_hash": "12bd759dd2f25af6dc59653c590b7056236cdf1a"
+          }
+        },
+        {
+          "client_id": "514555497888-v782rredm5imugg32kn2v6fucqdaqo45.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd5DXgXSWsLsqFO40AOCmtHTXdL1JB6KE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "514555497888-v782rredm5imugg32kn2v6fucqdaqo45.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "514555497888-7501arptaptackihvq5rgrbqnoh89rv4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devline.falaqNashr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

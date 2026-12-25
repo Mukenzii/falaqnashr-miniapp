@@ -1,0 +1,33 @@
+# Telegram Mini App on the server: one unprivileged nginx container, reachable
+# only from this machine (the host's nginx puts HTTPS in front of it).
+# The app's files are a plain folder next to this file (./web), so publishing
+# a new version is a file copy: no rebuild, no restart.
+name: falaq-miniapp
+
+services:
+  web:
+    image: nginxinc/nginx-unprivileged:1.29-alpine
+    init: true
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=64m
+      - /etc/nginx/conf.d:mode=1777,size=1m
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    ports:
+      - "127.0.0.1:5179:8080"
+    environment:
+      # Backend the app's requests are forwarded to.
+      FALAQ_API_ORIGIN: ${FALAQ_API_ORIGIN:-https://api.falaqnashr.uz}
+    volumes:
+      - ./nginx.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./web:/usr/share/nginx/html/miniapp:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/miniapp/version.json"]
+      interval: 20s
+      timeout: 5s
+      start_period: 5s
+      retries: 3
+    logging:
+      driver: local

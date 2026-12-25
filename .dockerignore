@@ -1,0 +1,13 @@
+# Allow only build inputs. Never send local settings, credentials or archives.
+**
+!backend/package.json
+!backend/package-lock.json
+!backend/nest-cli.json
+!backend/tsconfig.json
+!backend/tsconfig.build.json
+!backend/src/**
+!app/build/web-local/**
+!docker/nginx.conf.template
+**/.DS_Store
+**/.env*
+**/*.spec.ts

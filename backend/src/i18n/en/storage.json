@@ -1,0 +1,9 @@
+{
+  "not_configured": "File storage is not configured",
+  "file_required": "No file was provided",
+  "invalid_image_type": "Only JPEG, PNG or WebP images are accepted",
+  "file_too_large": "File is too large (max 5 MB)",
+  "upload_too_large": "File is too large (max 2 MB)",
+  "invalid_upload": "The image could not be read: the file is corrupt or does not match the declared format",
+  "empty_svg": "No drawable elements remained after sanitizing the SVG. It may contain a raster image or a script — upload a clean vector export"
+}

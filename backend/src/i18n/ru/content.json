@@ -1,0 +1,16 @@
+{
+  "edition_not_found": "Формат книги не найден",
+  "asset_not_found": "Файл не найден",
+  "invalid_format": "Тип файла не поддерживается",
+  "file_too_large": "Размер файла превышает допустимый предел",
+  "upload_not_confirmed": "Сначала загрузите файл (загрузка не подтверждена)",
+  "upload_not_found": "Загруженный файл не найден",
+  "encryption_disabled": "Шифрование контента не настроено",
+  "preview_not_found": "Бесплатный фрагмент не найден",
+  "preview_locked": "Этот фрагмент больше не бесплатный",
+  "processing_started": "Обработка началась",
+  "book_not_found": "Книга не найдена",
+  "highlight_not_found": "Цитата не найдена",
+  "highlight_category_unknown": "Неизвестная категория цитаты",
+  "highlight_client_id_conflict": "Этот `clientId` принадлежит цитате из другой книги"
+}

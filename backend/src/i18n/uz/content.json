@@ -1,0 +1,16 @@
+{
+  "edition_not_found": "Kitob formati topilmadi",
+  "asset_not_found": "Fayl topilmadi",
+  "invalid_format": "Fayl turi qo'llab-quvvatlanmaydi",
+  "file_too_large": "Fayl hajmi ruxsat etilgan chegaradan katta",
+  "upload_not_confirmed": "Avval fayl yuklang (yuklash tasdiqlanmagan)",
+  "upload_not_found": "Yuklangan fayl topilmadi",
+  "encryption_disabled": "Kontent shifrlash sozlanmagan",
+  "preview_not_found": "Bepul namuna topilmadi",
+  "preview_locked": "Bu namuna endi bepul emas",
+  "processing_started": "Qayta ishlash boshlandi",
+  "book_not_found": "Kitob topilmadi",
+  "highlight_not_found": "Iqtibos topilmadi",
+  "highlight_category_unknown": "Iqtibos turkumi noto'g'ri",
+  "highlight_client_id_conflict": "Bu `clientId` boshqa kitobning iqtibosiga tegishli"
+}

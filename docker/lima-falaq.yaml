@@ -1,0 +1,37 @@
+# Dedicated small Linux machine that runs Docker for this project.
+minimumLimaVersion: 2.0.0
+containerd:
+  system: false
+  user: false
+mounts: []
+provision:
+- mode: system
+  script: |
+    set -eu
+    if ! command -v dockerd >/dev/null; then
+      apk add --no-cache docker
+      addgroup '{{.User}}' docker
+      mkdir -p /etc/docker
+      echo '{"features":{"containerd-snapshotter":false}}' >/etc/docker/daemon.json
+      rc-update add docker default
+    fi
+    rc-service docker start
+portForwards:
+- guestIP: 127.0.0.1
+  guestPort: 5179
+  hostIP: 127.0.0.1
+  hostPort: 5179
+  proto: tcp
+- guestSocket: "/var/run/docker.sock"
+  hostSocket: "{{.Dir}}/sock/docker.sock"
+images:
+- location: "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-x86_64-uefi-cloudinit-r0.qcow2"
+  arch: "x86_64"
+  digest: "sha512:0216a1c94d89eaf02e43f05c5504ff2031044ecfe219da246102dd9c91cb52227c3994ec08178f6e260c26f11bf4de4ce41722f93cca5a7b6a493e13366fa308"
+- location: "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/cloud/alpine-3.23.8-aarch64-uefi-cloudinit-r0.qcow2"
+  arch: "aarch64"
+  digest: "sha512:bd1347e5d9647c581a8671e654c0f0702b5adf27c133907d9622ade39b6dd51688cecf0745f5bf408088372932d981346e3eaa86a30e6396ab088b3e5dc62452"
+cpus: 2
+memory: 2GiB
+disk: 8GiB
+mountType: virtiofs

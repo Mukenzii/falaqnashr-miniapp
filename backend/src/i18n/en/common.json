@@ -1,0 +1,25 @@
+{
+  "ok": "Success",
+  "created": "Successfully created",
+  "updated": "Successfully updated",
+  "deleted": "Successfully deleted",
+  "not_found": "{resource} not found",
+  "conflict": "A record with these details already exists",
+  "invalid_reference": "Some of the referenced records were not found",
+  "duplicate_value": "A duplicate value was provided",
+  "validation_failed": "Validation failed",
+  "internal_error": "An unexpected server error occurred",
+  "cover_required_to_publish": "Upload a cover image before publishing the book",
+  "resource": {
+    "author": "Author",
+    "banner": "Banner",
+    "book": "Book",
+    "category": "Category",
+    "collection": "Collection",
+    "promo_code": "Promo code",
+    "series": "Series",
+    "subscription_plan": "Plan",
+    "traffic_source": "Campaign",
+    "user": "User"
+  }
+}

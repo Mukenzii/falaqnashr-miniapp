@@ -1,0 +1,9 @@
+{
+  "not_found": "Notification not found",
+  "send_queued": "Notification queued",
+  "scheduled_in_past": "Scheduled time must be in the future",
+  "segment_incomplete": "The segment is missing a required field",
+  "deep_link_not_allowed": "Only falaq: or https: links are allowed",
+  "level_not_found": "No such level is configured",
+  "subtype_requires_new_book": "The subtype only applies to `NEW_BOOK` notifications"
+}

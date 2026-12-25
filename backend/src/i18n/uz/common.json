@@ -1,0 +1,25 @@
+{
+  "ok": "Muvaffaqiyatli",
+  "created": "Muvaffaqiyatli yaratildi",
+  "updated": "Muvaffaqiyatli yangilandi",
+  "deleted": "Muvaffaqiyatli o'chirildi",
+  "not_found": "{resource} topilmadi",
+  "conflict": "Bunday yozuv allaqachon mavjud",
+  "invalid_reference": "Ko'rsatilgan bog'lanishlardan ba'zilari topilmadi",
+  "duplicate_value": "Takrorlangan qiymat kiritildi",
+  "validation_failed": "Kiritilgan ma'lumotlar noto'g'ri",
+  "internal_error": "Serverda kutilmagan xatolik yuz berdi",
+  "cover_required_to_publish": "Kitobni chop etish uchun avval muqova rasmini yuklang",
+  "resource": {
+    "author": "Muallif",
+    "banner": "Banner",
+    "book": "Kitob",
+    "category": "Kategoriya",
+    "collection": "Kolleksiya",
+    "promo_code": "Promokod",
+    "series": "Turkum",
+    "subscription_plan": "Tarif",
+    "traffic_source": "Kampaniya",
+    "user": "Foydalanuvchi"
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Splash — brend rangi, temaga bog'liq emas.
+         Native splash Flutter'dan oldin chiziladi va ilovadagi tema tanlovini
+         bilmaydi (faqat tizim temasini ko'radi). Shuning uchun light/dark'da
+         bir xil ko'k: tizim dark bo'lsa ham qora→ko'k sakrash bo'lmaydi. -->
+    <item>
+        <color android:color="#FF4D7DDD" />
+    </item>
+    <!-- Markazda oq logo -->
+    <item
+        android:drawable="@drawable/type_logo"
+        android:gravity="center"
+        android:width="178dp"
+        android:height="80dp" />
+</layer-list>
